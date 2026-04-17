@@ -1,0 +1,6 @@
+Pruebas integrales GitGub
+Proyecto:"Promedio de 5 calificaciones "
+Integrantes:Francisco Javier Estudillo Palma
+Descripcion:Codigo de c++ para sacar el promedio de 5 calificaciones,para poder sacar el promedio se ocupo sumas las 5 calificaciones y dividirlas entre 5.
+Modulos:Captura de datos Operaciones
+Conclusion:despues de realizar el codigo c++ pudimos sacar el promedio de un semestre sin tener que hacer la operacion solo colacando la calificacion de cada parcial haciendo de forma mas facil y rapida.
