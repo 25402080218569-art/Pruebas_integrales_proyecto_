@@ -15,6 +15,7 @@ cout<<"Ingresa la cuarta calificacion: ";
 cin>>cal4;
 cout<<"Ingresa la quinta calificacion: ";
 cin>>cal5;
+#Módulo de cálculos y validación
 //Calcular el promedio
 pro=(cal1+cal2+cal3+cal4+cal5)/5;
 //Mostrar promedio
