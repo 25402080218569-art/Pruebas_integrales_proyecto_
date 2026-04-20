@@ -1,4 +1,4 @@
-#include <iostream>
+#Módulo captura de datos#include <iostream>
 using namespace std;
 
 int main()
